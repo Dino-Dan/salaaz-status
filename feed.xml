@@ -34,13 +34,4 @@
     <category term="resolved"/>
     <summary type="text">Vendor Portal was affected from 2026-08-03T13:55:49Z until 2026-08-03T14:15:29Z (20 min of impact).</summary>
   </entry>
-  <entry>
-    <title>Salaaz Marketplace — resolved after 20 min</title>
-    <id>https://status.salaaz.com/incidents.html#incident-20</id>
-    <link rel="alternate" href="https://status.salaaz.com/incidents.html#incident-20"/>
-    <published>2026-08-03T13:55:34.000Z</published>
-    <updated>2026-08-03T14:15:25.000Z</updated>
-    <category term="resolved"/>
-    <summary type="text">Salaaz Marketplace was affected from 2026-08-03T13:55:34Z until 2026-08-03T14:15:25Z (20 min of impact).</summary>
-  </entry>
 </feed>
