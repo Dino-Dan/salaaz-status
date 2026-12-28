@@ -13,22 +13,22 @@
       "name": "Salaaz Marketplace",
       "url": "https://salaaz.com/",
       "status": "up",
-      "response_time_ms": 515,
+      "response_time_ms": 1696,
       "uptime_90d": 99.85,
       "monitored_since": "2026-05-08T00:00:00.000Z",
-      "last_checked": "2026-12-27T04:00:50.432Z"
+      "last_checked": "2026-12-28T02:42:22.548Z"
     },
     {
       "slug": "vendor-portal",
       "name": "Vendor Portal",
       "url": "https://vendor.salaaz.com/",
       "status": "up",
-      "response_time_ms": 208,
+      "response_time_ms": 22,
       "uptime_90d": 99.86,
       "monitored_since": "2026-05-08T00:00:00.000Z",
-      "last_checked": "2026-12-27T04:00:50.675Z"
+      "last_checked": "2026-12-28T02:42:22.636Z"
     }
   ],
   "active_incidents": [],
-  "last_checked": "2026-12-27T04:00:50.675Z"
+  "last_checked": "2026-12-28T02:42:22.636Z"
 }
